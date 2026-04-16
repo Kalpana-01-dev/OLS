@@ -1,0 +1,48 @@
+[30-Aug-2021 17:07:50 Asia/Bangkok] PHP Notice:  Undefined variable: conn3 in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/approve.php on line 38
+[30-Aug-2021 17:07:50 Asia/Bangkok] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/approve.php on line 38
+[01-Sep-2021 15:18:43 Asia/Bangkok] PHP Fatal error:  Call to a member function fetch_assoc() on boolean in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_notify.php on line 25
+[01-Sep-2021 15:19:55 Asia/Bangkok] PHP Fatal error:  Call to a member function fetch_assoc() on boolean in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_notify.php on line 25
+[01-Sep-2021 15:21:17 Asia/Bangkok] PHP Notice:  Undefined index: of_id in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_notify.php on line 27
+[01-Sep-2021 15:21:17 Asia/Bangkok] PHP Notice:  Undefined index: of_id in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_notify.php on line 27
+[01-Sep-2021 15:21:28 Asia/Bangkok] PHP Notice:  Undefined index: of_id in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_notify.php on line 27
+[01-Sep-2021 15:21:28 Asia/Bangkok] PHP Notice:  Undefined index: of_id in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_notify.php on line 27
+[01-Sep-2021 15:43:17 Asia/Bangkok] PHP Notice:  Undefined index: person_id in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 39
+[01-Sep-2021 15:43:17 Asia/Bangkok] PHP Notice:  Undefined index: person_id in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 40
+[01-Sep-2021 15:43:17 Asia/Bangkok] PHP Notice:  Undefined index: person_id in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 33
+[01-Sep-2021 15:43:17 Asia/Bangkok] PHP Notice:  Undefined index: person_id in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 34
+[01-Sep-2021 15:43:27 Asia/Bangkok] PHP Notice:  Undefined index: person_id in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 39
+[01-Sep-2021 15:43:27 Asia/Bangkok] PHP Notice:  Undefined index: person_id in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 40
+[01-Sep-2021 15:43:27 Asia/Bangkok] PHP Notice:  Undefined index: person_id in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 33
+[01-Sep-2021 15:43:27 Asia/Bangkok] PHP Notice:  Undefined index: person_id in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 34
+[01-Sep-2021 15:49:26 Asia/Bangkok] PHP Fatal error:  Call to a member function fetch_assoc() on boolean in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 55
+[01-Sep-2021 15:50:03 Asia/Bangkok] PHP Fatal error:  Call to a member function fetch_assoc() on boolean in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 55
+[01-Sep-2021 15:51:36 Asia/Bangkok] PHP Notice:  Undefined index: person_id in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 88
+[01-Sep-2021 15:51:36 Asia/Bangkok] PHP Notice:  Undefined index:  in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 88
+[01-Sep-2021 15:51:36 Asia/Bangkok] PHP Notice:  Undefined index: person_id in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 82
+[01-Sep-2021 15:51:36 Asia/Bangkok] PHP Notice:  Undefined index:  in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 82
+[01-Sep-2021 16:04:37 Asia/Bangkok] PHP Notice:  Undefined index: person_id in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 88
+[01-Sep-2021 16:04:37 Asia/Bangkok] PHP Notice:  Undefined index:  in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 88
+[01-Sep-2021 16:04:37 Asia/Bangkok] PHP Notice:  Undefined index: person_id in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 82
+[01-Sep-2021 16:04:37 Asia/Bangkok] PHP Notice:  Undefined index:  in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 82
+[01-Sep-2021 16:04:45 Asia/Bangkok] PHP Notice:  Undefined index: person_id in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 88
+[01-Sep-2021 16:04:45 Asia/Bangkok] PHP Notice:  Undefined index:  in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 88
+[01-Sep-2021 16:04:45 Asia/Bangkok] PHP Notice:  Undefined index: person_id in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 82
+[01-Sep-2021 16:04:45 Asia/Bangkok] PHP Notice:  Undefined index:  in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 82
+[01-Sep-2021 16:07:45 Asia/Bangkok] PHP Notice:  Undefined index: ravish3474@outlook.com in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 89
+[01-Sep-2021 16:10:20 Asia/Bangkok] PHP Notice:  Array to string conversion in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 61
+[01-Sep-2021 16:10:20 Asia/Bangkok] PHP Notice:  Undefined variable: Array in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 61
+[01-Sep-2021 16:11:04 Asia/Bangkok] PHP Notice:  Undefined index: ravish3474@outlook.com in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 90
+[01-Sep-2021 16:11:44 Asia/Bangkok] PHP Warning:  Illegal offset type in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 90
+[01-Sep-2021 16:15:23 Asia/Bangkok] PHP Notice:  Undefined index: user_email in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 56
+[01-Sep-2021 16:20:20 Asia/Bangkok] PHP Notice:  Undefined index: user_email in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 56
+[05-Sep-2021 01:31:49 Asia/Bangkok] PHP Notice:  Undefined variable: conn2 in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/save_chat_msg.php on line 13
+[05-Sep-2021 01:31:49 Asia/Bangkok] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/save_chat_msg.php on line 13
+[05-Sep-2021 01:31:49 Asia/Bangkok] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, null given in /home/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/save_chat_msg.php on line 14
+[16-Aug-2022 07:39:02 Asia/Bangkok] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home2/jogjoino/online.jog-joinourgame.com/db.php on line 30
+[16-Aug-2022 07:39:02 Asia/Bangkok] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home2/jogjoino/online.jog-joinourgame.com/db.php on line 32
+[16-Aug-2022 07:39:02 Asia/Bangkok] PHP Warning:  mysqli_set_charset(): Couldn't fetch mysqli in /home2/jogjoino/online.jog-joinourgame.com/db.php on line 34
+[08-Nov-2022 07:39:04 Asia/Bangkok] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home2/jogjoino/online.jog-joinourgame.com/db.php on line 30
+[08-Nov-2022 07:39:04 Asia/Bangkok] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home2/jogjoino/online.jog-joinourgame.com/db.php on line 32
+[08-Nov-2022 07:39:04 Asia/Bangkok] PHP Warning:  mysqli_set_charset(): Couldn't fetch mysqli in /home2/jogjoino/online.jog-joinourgame.com/db.php on line 34
+[12-Sep-2023 22:18:43 Asia/Bangkok] PHP Notice:  Undefined index: ctaylor@exclusivepro.com in /home2/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 90
+[12-Sep-2023 22:18:43 Asia/Bangkok] PHP Notice:  Undefined index: uniforms@chicagostallions.com in /home2/jogjoino/online.jog-joinourgame.com/ajax/final_approvals/get_chat_msg.php on line 90

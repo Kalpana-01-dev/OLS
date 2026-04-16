@@ -1,0 +1,52 @@
+[19-Jan-2026 16:39:59 Asia/Bangkok] PHP Fatal error:  Uncaught Error: Call to a member function fetch_all() on bool in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/dashboard/dashboard_sql.php:24
+Stack trace:
+#0 /home2/jogjoino/ols-test.jog-joinourgame.com/orderDetail.php(7): GetYearArr()
+#1 /home2/jogjoino/ols-test.jog-joinourgame.com/index.php(685): include('/home2/jogjoino...')
+#2 {main}
+  thrown in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/dashboard/dashboard_sql.php on line 24
+[19-Jan-2026 16:49:08 Asia/Bangkok] PHP Notice:  Array to string conversion in /home2/jogjoino/ols-test.jog-joinourgame.com/orderDetail.php on line 226
+[19-Jan-2026 16:49:08 Asia/Bangkok] PHP Notice:  Array to string conversion in /home2/jogjoino/ols-test.jog-joinourgame.com/orderDetail.php on line 226
+[19-Jan-2026 16:49:08 Asia/Bangkok] PHP Notice:  Array to string conversion in /home2/jogjoino/ols-test.jog-joinourgame.com/orderDetail.php on line 226
+[19-Jan-2026 17:51:53 Asia/Bangkok] PHP Warning:  mysqli::__construct(): (HY000/2002): Connection refused in /home2/jogjoino/ols-test.jog-joinourgame.com/db.php on line 61
+[19-Jan-2026 17:51:53 Asia/Bangkok] PHP Warning:  mysqli::__construct(): (HY000/2002): Connection refused in /home2/jogjoino/ols-test.jog-joinourgame.com/db.php on line 65
+[19-Jan-2026 17:51:53 Asia/Bangkok] PHP Warning:  mysqli::__construct(): (HY000/2002): Connection refused in /home2/jogjoino/ols-test.jog-joinourgame.com/db.php on line 71
+[19-Jan-2026 17:51:53 Asia/Bangkok] PHP Warning:  mysqli_set_charset(): Couldn't fetch mysqli in /home2/jogjoino/ols-test.jog-joinourgame.com/db.php on line 74
+[19-Jan-2026 17:51:53 Asia/Bangkok] PHP Warning:  mysqli::__construct(): (HY000/2002): Connection refused in /home2/jogjoino/ols-test.jog-joinourgame.com/db.php on line 77
+[19-Jan-2026 17:51:53 Asia/Bangkok] PHP Warning:  mysqli::__construct(): (HY000/2002): Connection refused in /home2/jogjoino/ols-test.jog-joinourgame.com/db.php on line 61
+[19-Jan-2026 17:51:53 Asia/Bangkok] PHP Warning:  mysqli::__construct(): (HY000/2002): Connection refused in /home2/jogjoino/ols-test.jog-joinourgame.com/db.php on line 65
+[19-Jan-2026 17:51:53 Asia/Bangkok] PHP Warning:  mysqli::__construct(): (HY000/2002): Connection refused in /home2/jogjoino/ols-test.jog-joinourgame.com/db.php on line 71
+[19-Jan-2026 17:51:53 Asia/Bangkok] PHP Warning:  mysqli_set_charset(): Couldn't fetch mysqli in /home2/jogjoino/ols-test.jog-joinourgame.com/db.php on line 74
+[19-Jan-2026 17:51:53 Asia/Bangkok] PHP Warning:  mysqli::__construct(): (HY000/2002): Connection refused in /home2/jogjoino/ols-test.jog-joinourgame.com/db.php on line 77
+[22-Jan-2026 17:00:00 Asia/Bangkok] PHP Warning:  include(./order_form_model.php): failed to open stream: No such file or directory in /home2/jogjoino/ols-test.jog-joinourgame.com/orderDetail.php on line 286
+[22-Jan-2026 17:00:00 Asia/Bangkok] PHP Warning:  include(): Failed opening './order_form_model.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home2/jogjoino/ols-test.jog-joinourgame.com/orderDetail.php on line 286
+[22-Jan-2026 17:00:15 Asia/Bangkok] PHP Warning:  include(order_form_model.php): failed to open stream: No such file or directory in /home2/jogjoino/ols-test.jog-joinourgame.com/orderDetail.php on line 286
+[22-Jan-2026 17:00:15 Asia/Bangkok] PHP Warning:  include(): Failed opening 'order_form_model.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home2/jogjoino/ols-test.jog-joinourgame.com/orderDetail.php on line 286
+[04-Feb-2026 18:25:08 Asia/Bangkok] PHP Notice:  session_start(): A session had already been started - ignoring in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/dashboard/dashboard_sql.php on line 2
+[05-Feb-2026 18:29:53 Asia/Bangkok] PHP Notice:  Undefined index: status in /home2/jogjoino/ols-test.jog-joinourgame.com/orderDetail.php on line 9
+[05-Feb-2026 18:29:53 Asia/Bangkok] PHP Notice:  Undefined index: year in /home2/jogjoino/ols-test.jog-joinourgame.com/orderDetail.php on line 10
+[05-Feb-2026 18:30:38 Asia/Bangkok] PHP Notice:  Undefined index: year in /home2/jogjoino/ols-test.jog-joinourgame.com/orderDetail.php on line 10
+[05-Feb-2026 18:30:45 Asia/Bangkok] PHP Notice:  Undefined index: year in /home2/jogjoino/ols-test.jog-joinourgame.com/orderDetail.php on line 10
+[05-Feb-2026 18:31:38 Asia/Bangkok] PHP Notice:  Undefined index: year in /home2/jogjoino/ols-test.jog-joinourgame.com/orderDetail.php on line 10
+[05-Feb-2026 18:32:16 Asia/Bangkok] PHP Notice:  Undefined index: type in /home2/jogjoino/ols-test.jog-joinourgame.com/orderDetail.php on line 9
+[05-Feb-2026 18:32:16 Asia/Bangkok] PHP Notice:  Undefined index: year in /home2/jogjoino/ols-test.jog-joinourgame.com/orderDetail.php on line 10
+[14-Apr-2026 14:27:11 Asia/Bangkok] PHP Notice:  Undefined variable: order_main_id in /home2/jogjoino/ols-test.jog-joinourgame.com/getOrder_code.php on line 19
+[14-Apr-2026 14:35:44 Asia/Bangkok] PHP Notice:  Undefined variable: a_size in /home2/jogjoino/ols-test.jog-joinourgame.com/edit_order.php on line 841
+[14-Apr-2026 14:38:00 Asia/Bangkok] PHP Notice:  Undefined variable: a_size in /home2/jogjoino/ols-test.jog-joinourgame.com/edit_order.php on line 841
+[14-Apr-2026 19:32:24 Asia/Bangkok] PHP Notice:  Undefined index: draft_id in /home2/jogjoino/ols-test.jog-joinourgame.com/edit_order.php on line 437
+[14-Apr-2026 19:32:24 Asia/Bangkok] PHP Notice:  Undefined index: draft_id in /home2/jogjoino/ols-test.jog-joinourgame.com/edit_order.php on line 437
+[14-Apr-2026 19:32:24 Asia/Bangkok] PHP Notice:  Undefined index: draft_id in /home2/jogjoino/ols-test.jog-joinourgame.com/edit_order.php on line 437
+[14-Apr-2026 19:32:24 Asia/Bangkok] PHP Notice:  Undefined index: draft_id in /home2/jogjoino/ols-test.jog-joinourgame.com/edit_order.php on line 437
+[14-Apr-2026 19:32:25 Asia/Bangkok] PHP Notice:  Undefined index: draft_id in /home2/jogjoino/ols-test.jog-joinourgame.com/edit_order.php on line 437
+[14-Apr-2026 20:11:44 Asia/Bangkok] PHP Notice:  Undefined variable: a_size in /home2/jogjoino/ols-test.jog-joinourgame.com/edit_order.php on line 841
+[15-Apr-2026 14:09:21 Asia/Bangkok] PHP Notice:  Trying to access array offset on value of type null in /home2/jogjoino/ols-test.jog-joinourgame.com/assign_used_data.php on line 121
+[15-Apr-2026 14:09:21 Asia/Bangkok] PHP Notice:  Trying to access array offset on value of type null in /home2/jogjoino/ols-test.jog-joinourgame.com/assign_used_data.php on line 121
+[15-Apr-2026 14:09:21 Asia/Bangkok] PHP Notice:  Trying to access array offset on value of type null in /home2/jogjoino/ols-test.jog-joinourgame.com/assign_used_data.php on line 145
+[15-Apr-2026 14:09:21 Asia/Bangkok] PHP Notice:  Trying to access array offset on value of type null in /home2/jogjoino/ols-test.jog-joinourgame.com/assign_used_data.php on line 145
+[15-Apr-2026 14:09:48 Asia/Bangkok] PHP Notice:  Trying to access array offset on value of type null in /home2/jogjoino/ols-test.jog-joinourgame.com/assign_used_data.php on line 121
+[15-Apr-2026 14:09:48 Asia/Bangkok] PHP Notice:  Trying to access array offset on value of type null in /home2/jogjoino/ols-test.jog-joinourgame.com/assign_used_data.php on line 121
+[15-Apr-2026 14:09:48 Asia/Bangkok] PHP Notice:  Trying to access array offset on value of type null in /home2/jogjoino/ols-test.jog-joinourgame.com/assign_used_data.php on line 145
+[15-Apr-2026 14:09:48 Asia/Bangkok] PHP Notice:  Trying to access array offset on value of type null in /home2/jogjoino/ols-test.jog-joinourgame.com/assign_used_data.php on line 145
+[15-Apr-2026 14:10:06 Asia/Bangkok] PHP Notice:  Trying to access array offset on value of type null in /home2/jogjoino/ols-test.jog-joinourgame.com/assign_used_data.php on line 121
+[15-Apr-2026 14:10:06 Asia/Bangkok] PHP Notice:  Trying to access array offset on value of type null in /home2/jogjoino/ols-test.jog-joinourgame.com/assign_used_data.php on line 121
+[15-Apr-2026 14:10:06 Asia/Bangkok] PHP Notice:  Trying to access array offset on value of type null in /home2/jogjoino/ols-test.jog-joinourgame.com/assign_used_data.php on line 145
+[15-Apr-2026 14:10:06 Asia/Bangkok] PHP Notice:  Trying to access array offset on value of type null in /home2/jogjoino/ols-test.jog-joinourgame.com/assign_used_data.php on line 145

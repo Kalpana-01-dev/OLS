@@ -1,0 +1,5 @@
+[24-Oct-2025 17:39:10 Asia/Bangkok] PHP Notice:  Undefined index: edit_draft_id in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/manage_order/submit_draft.php on line 24
+[24-Oct-2025 17:39:10 Asia/Bangkok] PHP Notice:  Undefined index: oi_id_delete in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/manage_order/submit_draft.php on line 25
+[24-Oct-2025 17:39:10 Asia/Bangkok] PHP Notice:  Undefined index: of_id_delete in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/manage_order/submit_draft.php on line 30
+[24-Oct-2025 18:16:14 Asia/Bangkok] PHP Notice:  Undefined index: of_id_delete in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/manage_order/submit_draft.php on line 30
+[24-Oct-2025 18:18:40 Asia/Bangkok] PHP Notice:  Undefined index: of_id_delete in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/manage_order/submit_draft.php on line 30

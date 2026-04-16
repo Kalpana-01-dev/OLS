@@ -1,0 +1,27 @@
+[20-Jan-2025 19:42:16 Asia/Bangkok] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/jogjoino/ols-test.jog-joinourgame.com/db.php:30
+Stack trace:
+#0 /home2/jogjoino/ols-test.jog-joinourgame.com/db.php(30): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'olsDash')
+#1 /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/main/check_login.php(4): include('/home2/jogjoino...')
+#2 {main}
+  thrown in /home2/jogjoino/ols-test.jog-joinourgame.com/db.php on line 30
+[20-Jan-2025 19:42:20 Asia/Bangkok] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/jogjoino/ols-test.jog-joinourgame.com/db.php:30
+Stack trace:
+#0 /home2/jogjoino/ols-test.jog-joinourgame.com/db.php(30): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'olsDash')
+#1 /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/main/check_login.php(4): include('/home2/jogjoino...')
+#2 {main}
+  thrown in /home2/jogjoino/ols-test.jog-joinourgame.com/db.php on line 30
+[03-Nov-2025 19:47:46 Asia/Bangkok] PHP Notice:  session_start(): A session had already been started - ignoring in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/main/update_password.php on line 3
+[03-Nov-2025 20:16:34 Asia/Bangkok] PHP Notice:  Undefined index: JOGOLS in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/main/update_password.php on line 5
+[03-Nov-2025 20:16:34 Asia/Bangkok] PHP Notice:  Trying to get property 'user_id' of non-object in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/main/update_password.php on line 6
+[03-Nov-2025 20:17:25 Asia/Bangkok] PHP Notice:  Undefined index: JOGOLS in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/main/update_password.php on line 5
+[03-Nov-2025 20:17:25 Asia/Bangkok] PHP Notice:  Trying to get property 'user_id' of non-object in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/main/update_password.php on line 6
+[04-Nov-2025 14:10:18 Asia/Bangkok] PHP Fatal error:  Uncaught Error: Cannot use object of type stdClass as array in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/main/update_password.php:31
+Stack trace:
+#0 {main}
+  thrown in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/main/update_password.php on line 31
+[04-Nov-2025 14:11:27 Asia/Bangkok] PHP Warning:  Illegal string offset 'sub_user_id' in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/main/update_password.php on line 31
+[04-Nov-2025 14:12:31 Asia/Bangkok] PHP Warning:  Illegal string offset 'sub_user_id' in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/main/update_password.php on line 34
+[04-Nov-2025 14:13:06 Asia/Bangkok] PHP Fatal error:  Uncaught Error: Cannot use object of type stdClass as array in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/main/update_password.php:34
+Stack trace:
+#0 {main}
+  thrown in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/main/update_password.php on line 34

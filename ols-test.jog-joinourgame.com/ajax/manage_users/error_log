@@ -1,0 +1,12 @@
+[25-Jan-2021 21:49:56 America/Chicago] PHP Warning:  Version warning: Imagick was compiled against Image Magick version 1654 but version 1650 is loaded. Imagick will run but may behave surprisingly in Unknown on line 0
+[25-Jan-2021 21:49:58 America/Chicago] PHP Warning:  Version warning: Imagick was compiled against Image Magick version 1654 but version 1650 is loaded. Imagick will run but may behave surprisingly in Unknown on line 0
+[25-Jan-2021 22:40:05 America/Chicago] PHP Warning:  Version warning: Imagick was compiled against Image Magick version 1654 but version 1650 is loaded. Imagick will run but may behave surprisingly in Unknown on line 0
+[25-Jan-2021 22:40:06 America/Chicago] PHP Warning:  Version warning: Imagick was compiled against Image Magick version 1654 but version 1650 is loaded. Imagick will run but may behave surprisingly in Unknown on line 0
+[23-Oct-2025 18:20:03 Asia/Bangkok] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/manage_users/submit_assign.php:41
+Stack trace:
+#0 {main}
+  thrown in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/manage_users/submit_assign.php on line 41
+[23-Oct-2025 18:20:08 Asia/Bangkok] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/manage_users/submit_assign.php:41
+Stack trace:
+#0 {main}
+  thrown in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/manage_users/submit_assign.php on line 41

@@ -1,0 +1,82 @@
+[17-Sep-2020 16:36:47 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home1/whitty99/public_html/online-services/ajax/design_approval/save_comment.php on line 29
+[17-Sep-2020 17:02:21 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home1/whitty99/public_html/online-services/ajax/design_approval/save_comment.php on line 35
+[18-Sep-2020 09:42:55 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home1/whitty99/public_html/online-services/ajax/design_approval/save_comment.php on line 35
+[18-Sep-2020 09:58:13 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home1/whitty99/public_html/online-services/ajax/design_approval/save_comment.php on line 35
+[18-Sep-2020 10:21:09 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home1/whitty99/public_html/online-services/ajax/design_approval/save_comment.php on line 35
+[18-Jan-2021 02:55:40 America/Chicago] PHP Warning:  Version warning: Imagick was compiled against Image Magick version 1654 but version 1650 is loaded. Imagick will run but may behave surprisingly in Unknown on line 0
+[18-Jan-2021 03:01:49 America/Chicago] PHP Warning:  Version warning: Imagick was compiled against Image Magick version 1654 but version 1650 is loaded. Imagick will run but may behave surprisingly in Unknown on line 0
+[18-Jan-2021 03:01:59 America/Chicago] PHP Warning:  Version warning: Imagick was compiled against Image Magick version 1654 but version 1650 is loaded. Imagick will run but may behave surprisingly in Unknown on line 0
+[18-Jan-2021 03:03:43 America/Chicago] PHP Warning:  Version warning: Imagick was compiled against Image Magick version 1654 but version 1650 is loaded. Imagick will run but may behave surprisingly in Unknown on line 0
+[18-Jan-2021 03:10:07 America/Chicago] PHP Warning:  Version warning: Imagick was compiled against Image Magick version 1654 but version 1650 is loaded. Imagick will run but may behave surprisingly in Unknown on line 0
+[18-Jan-2021 03:25:38 America/Chicago] PHP Warning:  Version warning: Imagick was compiled against Image Magick version 1654 but version 1650 is loaded. Imagick will run but may behave surprisingly in Unknown on line 0
+[25-Jan-2021 22:24:19 America/Chicago] PHP Warning:  Version warning: Imagick was compiled against Image Magick version 1654 but version 1650 is loaded. Imagick will run but may behave surprisingly in Unknown on line 0
+[25-Jan-2021 22:25:03 America/Chicago] PHP Warning:  Version warning: Imagick was compiled against Image Magick version 1654 but version 1650 is loaded. Imagick will run but may behave surprisingly in Unknown on line 0
+[26-Jan-2021 11:25:03 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home1/whitty99/public_html/online-services/ajax/design_approval/save_comment.php on line 54
+[25-Jan-2021 22:25:16 America/Chicago] PHP Warning:  Version warning: Imagick was compiled against Image Magick version 1654 but version 1650 is loaded. Imagick will run but may behave surprisingly in Unknown on line 0
+[25-Jan-2021 22:25:47 America/Chicago] PHP Warning:  Version warning: Imagick was compiled against Image Magick version 1654 but version 1650 is loaded. Imagick will run but may behave surprisingly in Unknown on line 0
+[26-Jan-2021 11:25:47 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home1/whitty99/public_html/online-services/ajax/design_approval/save_comment.php on line 54
+[26-Jan-2021 01:35:03 America/Chicago] PHP Warning:  Version warning: Imagick was compiled against Image Magick version 1654 but version 1650 is loaded. Imagick will run but may behave surprisingly in Unknown on line 0
+[26-Jan-2021 01:36:51 America/Chicago] PHP Warning:  Version warning: Imagick was compiled against Image Magick version 1654 but version 1650 is loaded. Imagick will run but may behave surprisingly in Unknown on line 0
+[26-Jan-2021 01:37:13 America/Chicago] PHP Warning:  Version warning: Imagick was compiled against Image Magick version 1654 but version 1650 is loaded. Imagick will run but may behave surprisingly in Unknown on line 0
+[26-Jan-2021 14:37:14 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home1/whitty99/public_html/online-services/ajax/design_approval/save_comment.php on line 54
+[26-Jan-2021 01:41:27 America/Chicago] PHP Warning:  Version warning: Imagick was compiled against Image Magick version 1654 but version 1650 is loaded. Imagick will run but may behave surprisingly in Unknown on line 0
+[26-Jan-2021 01:41:36 America/Chicago] PHP Warning:  Version warning: Imagick was compiled against Image Magick version 1654 but version 1650 is loaded. Imagick will run but may behave surprisingly in Unknown on line 0
+[27-Jan-2021 02:38:18 America/Chicago] PHP Warning:  Version warning: Imagick was compiled against Image Magick version 1654 but version 1650 is loaded. Imagick will run but may behave surprisingly in Unknown on line 0
+[27-Jan-2021 02:45:15 America/Chicago] PHP Warning:  Version warning: Imagick was compiled against Image Magick version 1654 but version 1650 is loaded. Imagick will run but may behave surprisingly in Unknown on line 0
+[29-Jan-2021 02:12:37 America/Chicago] PHP Warning:  Version warning: Imagick was compiled against Image Magick version 1654 but version 1650 is loaded. Imagick will run but may behave surprisingly in Unknown on line 0
+[16-Aug-2021 03:57:38 Asia/Bangkok] PHP Notice:  Undefined offset: 38 in /home2/jogjoino/online.jog-joinourgame.com/ajax/design_approval/show_design.php on line 294
+[23-Aug-2021 02:43:35 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home2/jogjoino/online.jog-joinourgame.com/ajax/design_approval/save_comment.php on line 63
+[23-Aug-2021 02:49:31 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home2/jogjoino/online.jog-joinourgame.com/ajax/design_approval/save_comment.php on line 63
+[26-Aug-2021 18:27:49 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home2/jogjoino/online.jog-joinourgame.com/ajax/design_approval/save_comment.php on line 54
+[26-Aug-2021 18:30:16 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home2/jogjoino/online.jog-joinourgame.com/ajax/design_approval/save_comment.php on line 63
+[26-Aug-2021 18:31:27 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home2/jogjoino/online.jog-joinourgame.com/ajax/design_approval/save_comment.php on line 63
+[26-Aug-2021 18:32:55 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home2/jogjoino/online.jog-joinourgame.com/ajax/design_approval/save_comment.php on line 63
+[26-Aug-2021 18:45:05 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home2/jogjoino/online.jog-joinourgame.com/ajax/design_approval/save_comment.php on line 63
+[26-Aug-2021 18:46:29 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home2/jogjoino/online.jog-joinourgame.com/ajax/design_approval/save_comment.php on line 62
+[26-Aug-2021 18:48:24 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home2/jogjoino/online.jog-joinourgame.com/ajax/design_approval/save_comment.php on line 62
+[26-Aug-2021 18:48:34 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home2/jogjoino/online.jog-joinourgame.com/ajax/design_approval/save_comment.php on line 62
+[26-Aug-2021 18:51:36 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home2/jogjoino/online.jog-joinourgame.com/ajax/design_approval/save_comment.php on line 62
+[03-Sep-2021 19:44:23 Asia/Bangkok] PHP Notice:  Undefined offset: 47 in /home/jogjoino/online.jog-joinourgame.com/ajax/design_approval/show_design.php on line 297
+[03-Sep-2021 19:44:23 Asia/Bangkok] PHP Notice:  Undefined offset: 47 in /home/jogjoino/online.jog-joinourgame.com/ajax/design_approval/show_design.php on line 297
+[03-Sep-2021 19:44:23 Asia/Bangkok] PHP Notice:  Undefined offset: 47 in /home/jogjoino/online.jog-joinourgame.com/ajax/design_approval/show_design.php on line 297
+[03-Sep-2021 19:44:23 Asia/Bangkok] PHP Notice:  Undefined offset: 47 in /home/jogjoino/online.jog-joinourgame.com/ajax/design_approval/show_design.php on line 297
+[03-Sep-2021 19:44:23 Asia/Bangkok] PHP Notice:  Undefined offset: 47 in /home/jogjoino/online.jog-joinourgame.com/ajax/design_approval/show_design.php on line 297
+[03-Sep-2021 19:44:23 Asia/Bangkok] PHP Notice:  Undefined offset: 47 in /home/jogjoino/online.jog-joinourgame.com/ajax/design_approval/show_design.php on line 297
+[03-Sep-2021 19:44:23 Asia/Bangkok] PHP Notice:  Undefined offset: 47 in /home/jogjoino/online.jog-joinourgame.com/ajax/design_approval/show_design.php on line 297
+[03-Sep-2021 19:44:23 Asia/Bangkok] PHP Notice:  Undefined offset: 47 in /home/jogjoino/online.jog-joinourgame.com/ajax/design_approval/show_design.php on line 297
+[03-Sep-2021 19:44:23 Asia/Bangkok] PHP Notice:  Undefined offset: 47 in /home/jogjoino/online.jog-joinourgame.com/ajax/design_approval/show_design.php on line 297
+[11-Oct-2021 12:50:50 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home/jogjoino/online.jog-joinourgame.com/ajax/design_approval/save_comment.php on line 54
+[10-Jan-2022 15:51:22 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home/jogjoino/online.jog-joinourgame.com/ajax/design_approval/save_comment.php on line 54
+[10-Jan-2022 16:06:55 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home/jogjoino/online.jog-joinourgame.com/ajax/design_approval/save_comment.php on line 60
+[10-Jan-2022 16:24:18 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home/jogjoino/online.jog-joinourgame.com/ajax/design_approval/save_comment.php on line 60
+[10-Jan-2022 16:47:11 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home/jogjoino/online.jog-joinourgame.com/ajax/design_approval/save_comment.php on line 54
+[23-Feb-2022 08:08:00 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home/jogjoino/online.jog-joinourgame.com/ajax/design_approval/save_comment.php on line 66
+[24-Feb-2022 22:34:23 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home/jogjoino/online.jog-joinourgame.com/ajax/design_approval/save_comment.php on line 66
+[02-Mar-2022 03:25:54 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home/jogjoino/online.jog-joinourgame.com/ajax/design_approval/save_comment.php on line 66
+[24-Mar-2022 02:45:09 Asia/Bangkok] PHP Notice:  Undefined offset: 56 in /home/jogjoino/online.jog-joinourgame.com/ajax/design_approval/show_design.php on line 297
+[24-Mar-2022 02:45:09 Asia/Bangkok] PHP Notice:  Undefined offset: 56 in /home/jogjoino/online.jog-joinourgame.com/ajax/design_approval/show_design.php on line 297
+[24-Mar-2022 02:45:09 Asia/Bangkok] PHP Notice:  Undefined offset: 56 in /home/jogjoino/online.jog-joinourgame.com/ajax/design_approval/show_design.php on line 297
+[24-Mar-2022 02:45:09 Asia/Bangkok] PHP Notice:  Undefined offset: 56 in /home/jogjoino/online.jog-joinourgame.com/ajax/design_approval/show_design.php on line 297
+[24-Mar-2022 02:45:21 Asia/Bangkok] PHP Notice:  Undefined offset: 56 in /home/jogjoino/online.jog-joinourgame.com/ajax/design_approval/show_design.php on line 297
+[24-Mar-2022 02:45:21 Asia/Bangkok] PHP Notice:  Undefined offset: 56 in /home/jogjoino/online.jog-joinourgame.com/ajax/design_approval/show_design.php on line 297
+[24-Mar-2022 02:45:21 Asia/Bangkok] PHP Notice:  Undefined offset: 56 in /home/jogjoino/online.jog-joinourgame.com/ajax/design_approval/show_design.php on line 297
+[24-Mar-2022 02:45:21 Asia/Bangkok] PHP Notice:  Undefined offset: 56 in /home/jogjoino/online.jog-joinourgame.com/ajax/design_approval/show_design.php on line 297
+[09-Apr-2022 02:43:08 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home2/jogjoino/online.jog-joinourgame.com/ajax/design_approval/save_comment.php on line 66
+[13-May-2022 08:17:40 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home2/jogjoino/online.jog-joinourgame.com/ajax/design_approval/save_comment.php on line 66
+[13-Jan-2023 05:07:48 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home2/jogjoino/online.jog-joinourgame.com/ajax/design_approval/save_comment.php on line 66
+[18-Apr-2023 20:43:11 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home2/jogjoino/online.jog-joinourgame.com/ajax/design_approval/save_comment.php on line 66
+[27-Dec-2023 16:10:23 Asia/Bangkok] PHP Notice:  Undefined variable: inner_html in /home2/jogjoino/online.jog-joinourgame.com/ajax/design_approval/save_comment.php on line 66
+[29-Oct-2025 17:51:42 Asia/Bangkok] PHP Notice:  Undefined variable: user_path in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/design_approval/show_design.php on line 323
+[29-Oct-2025 17:51:42 Asia/Bangkok] PHP Notice:  Undefined index: order_fie in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/design_approval/show_design.php on line 323
+[29-Oct-2025 17:51:42 Asia/Bangkok] PHP Notice:  Undefined variable: user_path in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/design_approval/show_design.php on line 323
+[29-Oct-2025 17:51:42 Asia/Bangkok] PHP Notice:  Undefined index: order_fie in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/design_approval/show_design.php on line 323
+[29-Oct-2025 17:51:42 Asia/Bangkok] PHP Notice:  Undefined variable: user_path in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/design_approval/show_design.php on line 323
+[29-Oct-2025 17:51:42 Asia/Bangkok] PHP Notice:  Undefined index: order_fie in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/design_approval/show_design.php on line 323
+[29-Oct-2025 17:51:42 Asia/Bangkok] PHP Notice:  Undefined variable: user_path in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/design_approval/show_design.php on line 323
+[29-Oct-2025 17:51:42 Asia/Bangkok] PHP Notice:  Undefined index: order_fie in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/design_approval/show_design.php on line 323
+[11-Nov-2025 17:45:59 Asia/Bangkok] PHP Notice:  Undefined offset: 47 in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/design_approval/show_design.php on line 401
+[11-Nov-2025 17:45:59 Asia/Bangkok] PHP Notice:  Undefined offset: 47 in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/design_approval/show_design.php on line 401
+[11-Nov-2025 17:46:31 Asia/Bangkok] PHP Notice:  Undefined offset: 47 in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/design_approval/show_design.php on line 401
+[11-Nov-2025 17:46:31 Asia/Bangkok] PHP Notice:  Undefined offset: 47 in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/design_approval/show_design.php on line 401
+[11-Nov-2025 17:46:41 Asia/Bangkok] PHP Notice:  Undefined offset: 47 in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/design_approval/show_design.php on line 401
+[11-Nov-2025 17:46:41 Asia/Bangkok] PHP Notice:  Undefined offset: 47 in /home2/jogjoino/ols-test.jog-joinourgame.com/ajax/design_approval/show_design.php on line 401
